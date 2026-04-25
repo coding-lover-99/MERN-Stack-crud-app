@@ -1,0 +1,30 @@
+.UserTable {
+    width: 60%;
+    margin: 50px auto;
+    padding: 50px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0.65);
+
+}
+
+.UserTable table {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.UserTable table thead th {
+    background-color: darkcyan;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.UserTable table tbody td {
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.actionButton button {
+    margin: 0 10px;
+}
